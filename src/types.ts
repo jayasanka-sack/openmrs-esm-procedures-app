@@ -50,7 +50,7 @@ export type Procedure = {
   durationUnit: ConceptReference;
   status: ConceptReference;
   outcomeCoded: ConceptReference;
-  outcomeNonCoded: ConceptReference;
+  outcomeNonCoded: string;
   notes: string;
   formNamespaceAndPath: string;
   voided: boolean;
